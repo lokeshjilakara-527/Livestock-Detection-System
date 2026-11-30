@@ -24,8 +24,6 @@ The system uses a trained YOLO11 model for animal detection, ResNet50-based imag
 14. Database Configuration
 15. Troubleshooting
 16. Limitations and Future Enhancements
-17. Project Team
-
 ---
 
 ## 1. Project Overview
@@ -614,21 +612,6 @@ Check that the required `.pt` files exist in their configured paths.
 - Identification performance depends on image quality and registered reference images.
 - Detection performance can improve with larger and more diverse datasets.
 - Future work can include mobile notifications, GPS tracking, and additional livestock categories.
-
----
-
-## 17. Project Team
-
-**Project Title:** Livestock AI Monitoring System
-
-**Project Contributors:**
-
-- **Lokesh Jilakara** – Animal Detection and Individual Identification
-- **M. Revanth** – Wildlife Intrusion Detection and Alerts
-- **P. Sujith** – Abnormal Temperature Monitoring
-
-**Project Type:** Undergraduate Research Opportunity Project (UROP)
-
 ---
 
 ## License
