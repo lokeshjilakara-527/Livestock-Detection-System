@@ -1,0 +1,356 @@
+/* Overview */
+
+.ov-hero {
+  --tone: var(--ink-3);
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 24px 40px;
+  margin: 28px 0 44px;
+  padding-left: 22px;
+  border-left: 7px solid var(--tone);
+}
+
+.ov-hero[data-tone="ok"] {
+  --tone: var(--ok);
+}
+
+.ov-hero[data-tone="warn"] {
+  --tone: #e29a1f;
+}
+
+.ov-hero[data-tone="bad"] {
+  --tone: var(--bad);
+}
+
+.ov-hero-text {
+  min-width: 0;
+}
+
+.ov-hero h1 {
+  max-width: 22ch;
+  font-size: var(--fs-3xl);
+  font-weight: 650;
+  font-stretch: 90%;
+  letter-spacing: -0.03em;
+  line-height: 1.06;
+  text-wrap: balance;
+}
+
+.ov-hero p {
+  max-width: 58ch;
+  margin-top: 14px;
+  color: var(--ink-2);
+  font-size: var(--fs-lg);
+  line-height: 1.45;
+}
+
+.ov-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(300px, 1fr);
+  gap: 56px;
+  align-items: start;
+}
+
+.ov-side,
+.ov-main {
+  display: grid;
+  gap: 44px;
+  align-content: start;
+}
+
+.ov-side {
+  gap: 40px;
+}
+
+.section-note {
+  color: var(--ink-3);
+  font-size: 13px;
+}
+
+.insight {
+  max-width: 62ch;
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  color: var(--ink-2);
+  font-size: 14px;
+}
+
+.stat-of {
+  color: var(--ink-3);
+  font-size: 0.55em;
+  font-weight: 550;
+}
+
+.bar-bad i {
+  background: var(--bad);
+}
+
+/* ---------- Checklist ---------- */
+.check-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.check-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 2px;
+  border-top: 1px solid var(--line);
+}
+
+.check-row:last-child {
+  border-bottom: 1px solid var(--line);
+}
+
+.check-mark {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 1.5px solid var(--line-strong);
+  color: var(--ink-3);
+}
+
+.is-done .check-mark {
+  border-color: var(--ok);
+  background: var(--ok);
+  color: var(--surface);
+}
+
+.check-text {
+  display: grid;
+  flex: 1;
+  min-width: 0;
+  gap: 1px;
+}
+
+.check-text strong {
+  font-size: 14.5px;
+  font-weight: 650;
+}
+
+.check-text span {
+  color: var(--ink-3);
+  font-size: 13px;
+}
+
+/* ---------- Needs attention ---------- */
+.att-list,
+.recent-list,
+.species-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.att-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 14px 6px;
+  border-top: 1px solid var(--line);
+  text-decoration: none;
+  transition: background-color 0.15s;
+}
+
+.att-list li:last-child .att-row {
+  border-bottom: 1px solid var(--line);
+}
+
+.att-row:hover {
+  background: var(--surface-2);
+}
+
+.att-icon {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+}
+
+.att-icon.tone-bad {
+  background: var(--bad-bg);
+  color: var(--bad);
+}
+
+.att-icon.tone-warn {
+  background: var(--warn-bg);
+  color: var(--warn);
+}
+
+.att-text {
+  display: grid;
+  gap: 2px;
+  flex: 1;
+  min-width: 0;
+}
+
+.att-text strong {
+  font-size: 15.5px;
+  font-weight: 650;
+}
+
+.att-text span {
+  color: var(--ink-2);
+  font-size: 14px;
+}
+
+.att-time {
+  color: var(--ink-3);
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.att-go {
+  flex-shrink: 0;
+  color: var(--ink-3);
+}
+
+.ov-clear {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 22px 6px;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.ov-clear-icon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--ok-bg);
+  color: var(--ok);
+}
+
+.ov-clear strong {
+  display: block;
+  font-size: 15.5px;
+  font-weight: 650;
+}
+
+.ov-clear p {
+  margin-top: 2px;
+  color: var(--ink-2);
+  font-size: 14px;
+}
+
+/* ---------- Herd ---------- */
+.species-list {
+  display: grid;
+  gap: 16px;
+}
+
+.species-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 14.5px;
+}
+
+.species-row strong {
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+}
+
+.bar,
+.meter {
+  height: 8px;
+  margin-top: 7px;
+  border-radius: 4px;
+  background: var(--surface-3);
+  overflow: hidden;
+}
+
+.bar i,
+.meter i {
+  display: block;
+  height: 100%;
+  border-radius: 0 4px 4px 0;
+  background: var(--series);
+  transition: width 0.4s ease;
+}
+
+.meter i {
+  background: var(--ok);
+}
+
+.ready-card {
+  margin-top: 26px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+}
+
+/* ---------- Recently registered ---------- */
+.recent-list li + li {
+  border-top: 1px solid var(--line);
+}
+
+.recent-list a {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 4px;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+.recent-list a:hover {
+  background: var(--surface-2);
+}
+
+.recent-list .eartag {
+  min-width: 92px;
+}
+
+.recent-name {
+  display: grid;
+  flex: 1;
+  min-width: 0;
+  line-height: 1.3;
+}
+
+.recent-name strong {
+  font-weight: 650;
+}
+
+.recent-name span {
+  color: var(--ink-3);
+  font-size: 13px;
+}
+
+.recent-list time {
+  color: var(--ink-3);
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+@media (max-width: 1040px) {
+  .ov-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 44px;
+  }
+}
+
+@media (max-width: 600px) {
+  .ov-hero {
+    margin: 20px 0 32px;
+    padding-left: 16px;
+    border-left-width: 6px;
+  }
+
+  .att-time {
+    display: none;
+  }
+}

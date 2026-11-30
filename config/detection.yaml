@@ -1,0 +1,7 @@
+weights_path: 'runs/yolo11/livestock_wildlife_retry/weights/best.pt'
+base_model: 'yolo11s.pt'
+
+imgsz: 640
+device: 0
+conf_threshold: 0.60
+iou_threshold: 0.50

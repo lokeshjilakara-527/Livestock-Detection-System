@@ -1,0 +1,380 @@
+/* ---------- Wildlife pop-ups ---------- */
+.wild-pops {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  z-index: 120;
+  display: grid;
+  gap: 12px;
+  width: min(420px, calc(100vw - 28px));
+  pointer-events: none;
+}
+
+.wild-pops > * {
+  pointer-events: auto;
+}
+
+.wild-pops-clear {
+  justify-self: end;
+  padding: 6px 12px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--ink-2);
+  font-size: 13px;
+  font-weight: 650;
+  box-shadow: var(--shadow-seg);
+}
+
+.wild-pops-clear:hover {
+  color: var(--ink);
+  border-color: var(--ink-3);
+}
+
+.wild-pop {
+  position: relative;
+  display: flex;
+  gap: 14px;
+  padding: 14px 14px 14px 14px;
+  border: 1px solid var(--line-strong);
+  border-left: 7px solid var(--bad);
+  border-radius: 14px;
+  background: var(--surface);
+  box-shadow: var(--shadow-pop);
+  animation: pop-in 0.32s cubic-bezier(0.2, 0.9, 0.3, 1.2);
+}
+
+@keyframes pop-in {
+  from {
+    opacity: 0;
+    transform: translateY(24px) scale(0.96);
+  }
+}
+
+.wild-pop-media {
+  flex-shrink: 0;
+  width: 92px;
+  height: 92px;
+  border-radius: 10px;
+  background: var(--bad-bg);
+  color: var(--bad);
+  overflow: hidden;
+}
+
+.wild-pop-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.wild-pop-paw {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  animation: paw-shake 1.4s ease-in-out infinite;
+}
+
+@keyframes paw-shake {
+  0%,
+  60%,
+  100% {
+    transform: none;
+  }
+  70% {
+    transform: rotate(-10deg);
+  }
+  80% {
+    transform: rotate(10deg);
+  }
+  90% {
+    transform: rotate(-6deg);
+  }
+}
+
+.wild-pop-body {
+  display: grid;
+  flex: 1;
+  align-content: start;
+  gap: 3px;
+  min-width: 0;
+  padding-right: 22px;
+}
+
+.wild-pop-kicker {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin: 0;
+  color: var(--bad);
+  font-size: 12px;
+  font-weight: 750;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.wild-pop-kicker i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: currentColor;
+  animation: live-pulse 1.2s ease-in-out infinite;
+}
+
+.wild-pop-body strong {
+  font-size: 16.5px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.wild-pop-body > span {
+  color: var(--ink-2);
+  font-size: 13.5px;
+}
+
+.wild-pop-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.wild-pop-x {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+}
+
+/* ---------- Bell ---------- */
+.bell {
+  position: relative;
+}
+
+.bell-btn {
+  position: relative;
+}
+
+.bell-btn.has-unread {
+  color: var(--bad);
+}
+
+.bell-count {
+  position: absolute;
+  top: 1px;
+  right: 0;
+  display: grid;
+  place-items: center;
+  min-width: 17px;
+  height: 17px;
+  padding: 0 4px;
+  border-radius: 999px;
+  background: var(--bad);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 750;
+  line-height: 1;
+}
+
+.bell-panel {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  z-index: 60;
+  width: min(360px, calc(100vw - 28px));
+  border: 1px solid var(--line-strong);
+  border-radius: 14px;
+  background: var(--surface);
+  box-shadow: var(--shadow-pop);
+  overflow: hidden;
+}
+
+.bell-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 16px 10px;
+}
+
+.bell-head h2 {
+  margin: 0;
+  font-size: 15.5px;
+  font-weight: 700;
+}
+
+.text-btn {
+  padding: 2px 4px;
+  border: 0;
+  background: none;
+  color: var(--ink-2);
+  font-size: 13px;
+  font-weight: 650;
+  text-decoration: underline;
+}
+
+.bell-empty {
+  display: flex;
+  gap: 12px;
+  padding: 6px 16px 18px;
+  color: var(--ink-3);
+}
+
+.bell-empty p {
+  margin: 0;
+  color: var(--ink-2);
+  font-size: 13.5px;
+  line-height: 1.5;
+}
+
+.bell-list {
+  max-height: 260px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  overflow-y: auto;
+  border-top: 1px solid var(--line);
+}
+
+.bell-list li + li {
+  border-top: 1px solid var(--line);
+}
+
+.bell-list a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 16px;
+  text-decoration: none;
+}
+
+.bell-list a:hover {
+  background: var(--surface-2);
+}
+
+.bell-list strong {
+  display: block;
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.bell-list small {
+  color: var(--ink-3);
+  font-size: 12.5px;
+}
+
+.bell-dot {
+  flex-shrink: 0;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--bad);
+}
+
+.bell-settings {
+  display: grid;
+  gap: 4px;
+  padding: 10px 16px 16px;
+  border-top: 1px solid var(--line);
+  background: var(--surface-2);
+}
+
+.bell-settings .btn {
+  justify-self: start;
+  margin-top: 8px;
+}
+
+.switch-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 8px 0;
+  cursor: pointer;
+}
+
+.switch-row.is-disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+.switch-row strong {
+  display: block;
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.switch-row small {
+  display: block;
+  margin-top: 1px;
+  color: var(--ink-3);
+  font-size: 12.5px;
+  line-height: 1.4;
+}
+
+.switch-row input[type="checkbox"] {
+  appearance: none;
+  position: relative;
+  flex-shrink: 0;
+  width: 40px;
+  height: 23px;
+  margin: 0;
+  border-radius: 999px;
+  background: var(--line-strong);
+  cursor: inherit;
+  transition: background-color 0.15s;
+}
+
+.switch-row input[type="checkbox"]::after {
+  content: "";
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+  transition: transform 0.15s;
+}
+
+.switch-row input[type="checkbox"]:checked {
+  background: var(--ok);
+}
+
+.switch-row input[type="checkbox"]:checked::after {
+  transform: translateX(17px);
+}
+
+.switch-row input[type="checkbox"]:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+@media (max-width: 600px) {
+  .wild-pops {
+    right: 14px;
+    bottom: 14px;
+    left: 14px;
+    width: auto;
+  }
+
+  .wild-pop-media {
+    width: 72px;
+    height: 72px;
+  }
+
+  .bell-panel {
+    position: fixed;
+    top: 66px;
+    right: 14px;
+    left: 14px;
+    width: auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wild-pop,
+  .wild-pop-paw,
+  .wild-pop-kicker i {
+    animation: none;
+  }
+}

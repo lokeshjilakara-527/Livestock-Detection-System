@@ -1,0 +1,6 @@
+# Starting values. Tune on your own footage; nothing here has been validated yet.
+match_threshold: 0.75        # minimum cosine similarity to accept an identity
+margin: 0.05                 # best match must beat the second best by this much
+min_crop_px: 48              # ignore crops smaller than this (width or height)
+identify_every_n_frames: 10  # identify each track every N frames
+votes_required: 3            # frames that must agree before a track gets a name

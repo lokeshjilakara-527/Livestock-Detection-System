@@ -1,0 +1,18 @@
+# Species this project is designed for.
+livestock:
+  - cow
+  - buffalo
+  - sheep
+  - goat
+  - camel
+
+# Wild classes stay empty until a dataset that contains them is validated.
+wild: []
+
+# Classes the trained detector (models/detection/livestock_5class.pt) outputs.
+active:
+  - cow
+  - buffalo
+  - sheep
+  - goat
+  - camel

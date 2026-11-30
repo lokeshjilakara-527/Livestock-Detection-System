@@ -1,0 +1,143 @@
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+logs/
+*.log
+
+# Private credentials
+credentials.json
+token.json
+.env
+.env.*
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Node dependencies
+node_modules/
+
+# Logs
+logs/
+*.log
+
+
+# Large demo videos
+outputs/predictions/*.mp4
+
+# Old backups
+archive/
+backups/
+backup_identity_20261104_162927/
+
+
+# Virtual environments
+.venv/
+venv/
+
+# Node dependencies
+node_modules/
+
+# Credentials
+.env
+.env.*
+!.env.example
+credentials.json
+token.json
+
+# Python cache
+__pycache__/
+*.pyc
+*.cache
+
+# Logs
+logs/
+*.log
+
+# Backups
+archive/
+backups/
+backup_identity_20261104_162927/
+
+# Large videos
+*.mp4
+*.avi
+*.mov
+
+# Temporary prediction outputs
+outputs/predictions/
+outputs/crops/
+outputs/wildlife/live/
+
+
+# Large audit and database backups
+PROJECT_CLEANUP_AUDIT.txt
+livestock_backup.db
+livestock_backup_before_mongodb.db
+
+
+# Large datasets
+data/
+
+# Generated videos and outputs
+outputs/
+
+# Temporary files
+alerts/
+*.db
+*.sqlite
+*.sqlite3
+
+# Python environment
+.venv/
+venv/
+
+# Node dependencies
+node_modules/
+
+# Credentials
+.env
+.env.*
+credentials.json
+token.json
+
+# Cache and logs
+__pycache__/
+*.pyc
+*.cache
+logs/
+*.log
+
+# Backups
+archive/
+backups/
+backup_identity_20261104_162927/
+
+
+# Old training experiments
+runs/combined_livestock_wildlife/
+runs/combined_livestock_wildlife_v8/
+runs/dataset_check/
+runs/dataset_check2/
+runs/livestock_yolo11n/
+runs/wildboar_validation/
+
+
+# Keep only the final trained model and its weights
+runs/*
+!runs/yolo11/
+runs/yolo11/*
+!runs/yolo11/livestock_wildlife_retry/
+runs/yolo11/livestock_wildlife_retry/*
+!runs/yolo11/livestock_wildlife_retry/weights/
+runs/yolo11/livestock_wildlife_retry/weights/*
+!runs/yolo11/livestock_wildlife_retry/weights/best.pt
+!runs/yolo11/livestock_wildlife_retry/weights/last.pt
+
